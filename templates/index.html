@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abhishek Yadav – AI Student & Builder</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div id="bg"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<main id="app"></main>
+<div id="lb" class="lb" onclick="closeLb(event)">
+  <button class="lb-close" onclick="closeLb()">✕</button>
+  <div class="lb-box">
+    <img id="lb-img" src="" alt="Enlarged view">
+    <div class="lb-info">
+      <h4 id="lb-title"></h4>
+      <p id="lb-desc"></p>
+    </div>
+  </div>
+</div>
+<script src="{{ url_for('portfolio_data_js') }}"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
